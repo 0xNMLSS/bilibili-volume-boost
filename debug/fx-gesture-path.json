@@ -1,0 +1,14 @@
+{
+  "a": {
+    "item": false,
+    "panel": false,
+    "gain": false
+  },
+  "b": {
+    "item": false,
+    "panel": false,
+    "gain": false,
+    "display": null
+  },
+  "c": {}
+}

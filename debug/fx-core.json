@@ -1,0 +1,24 @@
+{
+  "info": {
+    "type": "function",
+    "keys": [],
+    "proto": [
+      "constructor",
+      "apply",
+      "bind",
+      "call",
+      "toString"
+    ],
+    "objs": [],
+    "found": {}
+  },
+  "opened": {
+    "ok": false,
+    "reason": "no menuStore"
+  },
+  "shown": {
+    "ok": false,
+    "reason": "no plugin"
+  },
+  "gain": []
+}

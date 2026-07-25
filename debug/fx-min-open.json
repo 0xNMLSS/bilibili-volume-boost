@@ -1,0 +1,26 @@
+{
+  "full": {
+    "name": "full",
+    "panel": false,
+    "gain": false,
+    "active": true
+  },
+  "no_force_active": {
+    "name": "no_force_active",
+    "panel": false,
+    "gain": false,
+    "active": true
+  },
+  "mouse_only_no_contextmenu_first": {
+    "name": "mouse_only_no_contextmenu_first",
+    "panel": false,
+    "gain": false,
+    "active": true
+  },
+  "click_only_under_gesture": {
+    "name": "click_only_under_gesture",
+    "panel": false,
+    "gain": false,
+    "active": true
+  }
+}

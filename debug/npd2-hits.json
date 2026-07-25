@@ -1,0 +1,134 @@
+[
+  {
+    "k": "bl-audio-panel",
+    "snip": "                  background: @white-3;\\n                }\\n            }\\n        }\\n    }\\n}\\n\",\".bl-audio-panel {\\n  display: none;\\n  position: absolute;\\n  z-index: 80;\\n  pointer-events: auto;\\n  top: 50%;\\n  left: 50%;\\n  width: 400px;\\n  transform: translate(-50%, -"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": "der-radius: 4px;\\n  background: rgba(33, 33, 33, 0.9);\\n  -webkit-font-smoothing: antialiased;\\n}\\n.bl-audio-panel-close {\\n  position: absolute;\\n  top: 10px;\\n  right: 10px;\\n  height: 22px;\\n  width: 22px;\\n  fill: #fff;\\n  z-index: 2;\\n  cursor: pointer;\\n}\\n.bl-audio-p"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": "ight: 10px;\\n  height: 22px;\\n  width: 22px;\\n  fill: #fff;\\n  z-index: 2;\\n  cursor: pointer;\\n}\\n.bl-audio-panel-move {\\n  position: relative;\\n  display: flex;\\n}\\n.bl-audio-panel-move.bl-audio-right {\\n  transform: translateX(-100%);\\n}\\n.bl-audio-panel-preset-btn {\\n  "
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": "ex: 2;\\n  cursor: pointer;\\n}\\n.bl-audio-panel-move {\\n  position: relative;\\n  display: flex;\\n}\\n.bl-audio-panel-move.bl-audio-right {\\n  transform: translateX(-100%);\\n}\\n.bl-audio-panel-preset-btn {\\n  display: block;\\n  width: 20%;\\n  padding: 6px 8px;\\n  margin: 9px;\\"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": ";\\n  display: flex;\\n}\\n.bl-audio-panel-move.bl-audio-right {\\n  transform: translateX(-100%);\\n}\\n.bl-audio-panel-preset-btn {\\n  display: block;\\n  width: 20%;\\n  padding: 6px 8px;\\n  margin: 9px;\\n  cursor: pointer;\\n  background: rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": "padding: 6px 8px;\\n  margin: 9px;\\n  cursor: pointer;\\n  background: rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-panel-preset-btn:hover {\\n  background: #757575;\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active {\\n  background: var(--bpx-primary-color, #00a1d6);\\n}\\n.bl-audio-pan"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": "ound: rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-panel-preset-btn:hover {\\n  background: #757575;\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active {\\n  background: var(--bpx-primary-color, #00a1d6);\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active[data-val='default'] {\\n  backgrou"
+  },
+  {
+    "k": "bl-audio-panel",
+    "snip": ".bl-audio-panel-preset-btn.bl-audio-active {\\n  background: var(--bpx-primary-color, #00a1d6);\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active[data-val='default'] {\\n  background: rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-panel-left {\\n  flex: none;\\n  width: 100%;\\n}\\n.bl-aud"
+  },
+  {
+    "k": "音量增强",
+    "snip": "l-left-gain\">\\n                                    <div class=\"').concat(e,'-panel-left-gain-title\">音量增强</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-left\">-12dp</div>\\n                                    <div class=\"').conc"
+  },
+  {
+    "k": "left-gain",
+    "snip": "10px;\\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1);\\n  font-size: 16px;\\n}\\n.bl-audio-panel-left-gain {\\n  display: flex;\\n  justify-content: space-between;\\n  padding: 10px;\\n}\\n.bl-audio-panel-left-gain-center {\\n  width: 220px;\\n}\\n.bl-audio-panel-left-prese"
+  },
+  {
+    "k": "left-gain",
+    "snip": "t-gain {\\n  display: flex;\\n  justify-content: space-between;\\n  padding: 10px;\\n}\\n.bl-audio-panel-left-gain-center {\\n  width: 220px;\\n}\\n.bl-audio-panel-left-preset {\\n  display: flex;\\n  justify-content: space-between;\\n  flex-wrap: wrap;\\n  padding: 0 10px;\\n}\\n.b"
+  },
+  {
+    "k": "left-gain",
+    "snip": "tValue),t.customValue()})),t.settingList.push(n)})),this.gain=new N.iR(y.query(\".\".concat(e,\"-panel-left-gain .\").concat(e,\"-panel-left-gain-center\")),{dark:!0,value:this.eq2ui(this.effect.gain),trackLength:220,showTooltip:!0,formatTooltip:function(e){return t.ui2eq(e)"
+  },
+  {
+    "k": "left-gain",
+    "snip": "ttingList.push(n)})),this.gain=new N.iR(y.query(\".\".concat(e,\"-panel-left-gain .\").concat(e,\"-panel-left-gain-center\")),{dark:!0,value:this.eq2ui(this.effect.gain),trackLength:220,showTooltip:!0,formatTooltip:function(e){return t.ui2eq(e).toFixed(1)+\"\"}}),this.gain.on("
+  },
+  {
+    "k": "left-gain",
+    "snip": "panel-left-preset\">').concat(i,'</div>\\n                            <div class=\"').concat(e,'-panel-left-gain\">\\n                                    <div class=\"').concat(e,'-panel-left-gain-title\">音量增强</div>\\n                                    <div class=\"').concat(e"
+  },
+  {
+    "k": "left-gain",
+    "snip": ").concat(e,'-panel-left-gain\">\\n                                    <div class=\"').concat(e,'-panel-left-gain-title\">音量增强</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-left\">-12dp</div>\\n                                    <div cl"
+  },
+  {
+    "k": "left-gain",
+    "snip": "el-left-gain-title\">音量增强</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-left\">-12dp</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-center\">0dp</div>\\n                                    <div cl"
+  },
+  {
+    "k": "left-gain",
+    "snip": "el-left-gain-left\">-12dp</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-center\">0dp</div>\\n                                    <div class=\"').concat(e,'-panel-left-gain-left\">+12dp</div>\\n                                </div>\\n   "
+  },
+  {
+    "k": "audioEffect",
+    "snip": "Value=.5,this.baseRange=24,this.customLen=10,this.defaultType=\"10\",this.defaultValue=\"default\",this.audioEffect=t,this.config=t.config,this.effect=(0,o.pi)({left:this.defaultValue,right:this.defaultValue,rightType:this.defaultType,gain:0},t.config.data),this.config.data."
+  },
+  {
+    "k": "audioEffect",
+    "snip": "tion(t,e,i){var o,n;if(void 0===t&&(t=this.defaultValue),void 0===e&&(e=!1),this.effect.left=t,this.audioEffect.setEffectPreset(t,e),i){var a=this.prefix;null===(o=y.query(\".\".concat(a,\"-panel\\n                .\").concat(a,\"-panel-preset-btn.\").concat(a,\"-active\")))||voi"
+  },
+  {
+    "k": "audioEffect",
+    "snip": "n=i.classList)||void 0===n||n.add(\"\".concat(a,\"-active\"))}},t.prototype.customValue=function(){this.audioEffect.customEffect(this.effect.rightValue.slice(0),this.effect.rightType)},t.prototype.updateEffectValue=function(){var t=this;A[this.effect.rightType].forEach((func"
+  },
+  {
+    "k": "audioEffect",
+    "snip": "on(t){t?(this.customValue(),this.element.move.classList.add(\"\".concat(this.prefix,\"-right\"))):(this.audioEffect.reload(),this.setEffectPreset(this.effect.left,!0),this.effect.gain&&this.audioEffect.setGain(this.effect.gain),this.element.move.classList.remove(\"\".concat(th"
+  },
+  {
+    "k": "audioEffect",
+    "snip": "ght\"))):(this.audioEffect.reload(),this.setEffectPreset(this.effect.left,!0),this.effect.gain&&this.audioEffect.setGain(this.effect.gain),this.element.move.classList.remove(\"\".concat(this.prefix,\"-right\")))},t.prototype.tplUI=function(){var t=this,e=this.prefix,i=[];for("
+  },
+  {
+    "k": "audioEffect",
+    "snip": "eturn t.ui2eq(e).toFixed(1)+\"\"}}),this.gain.on(\"move\",(function(e){t.effect.gain=t.ui2eq(e.value),t.audioEffect.setGain(t.effect.gain)})),this.gain.on(\"change\",(function(e){e.manual&&(t.setLocal(),t.config.track(t.ui2eq(e.value).toFixed(1),\"audio_effect_gain\"))}))},t.pro"
+  },
+  {
+    "k": "audioEffect",
+    "snip": "Content=i.parseNum(t)}))),this.resetEffectValue(),this.updateEffectValue(),this.eqSet.value(e),this.audioEffect.setEffectType(t)},t.prototype.eq2ui=function(t){return t/this.baseRange+this.baseValue},t.prototype.ui2eq=function(t){return(t-this.baseValue)*this.baseRange},"
+  },
+  {
+    "k": "audioEffect",
+    "snip": "menuStore.state.showEffect&&!e.uiStore.isTinyView?e.show(t):e.hide()}));var i=this.localStore.get().audioEffect;i&&(i.custom&&\"default\"===i.right||(i.custom||\"default\"!==i.left||0!==i.gain)&&(this.report(i),this.initEffect(t,i)))},e.prototype.report=function(t){var e=t.c"
+  },
+  {
+    "k": "showPanel",
+    "snip": "0,o.pi)({},t.data),this.audio=new B(this.config),this.effectSelector=new M(this)}return t.prototype.showPanel=function(){this.effectSelector.show()},t.prototype.hidePanel=function(){this.effectSelector.hide()},t.prototype.play=function(){this.config.paused&&(this.confi"
+  },
+  {
+    "k": "showPanel",
+    "snip": "if(!this.audioEffect){var e=this.localStore.get().audioEffect;this.initEffect(t,e)}this.audioEffect.showPanel()},e.prototype.hide=function(){var t;null===(t=this.audioEffect)||void 0===t||t.hidePanel()},e.prototype.initEffect=function(t,e){var i=this;if(t){var o=this.f"
+  },
+  {
+    "k": "setGain",
+    "snip": "ectType=function(t){this.effectsObj.eq.node.selectType(t),this.setEffect(\"default\",!0)},t.prototype.setGain=function(t){this.noCtx()||this.gain.gain.setTargetAtTime(y.db2gain(t),this.audioCtx.currentTime,.015)},t.prototype.reload=function(){this.effectsObj.eq.node.re"
+  },
+  {
+    "k": "setGain",
+    "snip": "s.audioEffect.reload(),this.setEffectPreset(this.effect.left,!0),this.effect.gain&&this.audioEffect.setGain(this.effect.gain),this.element.move.classList.remove(\"\".concat(this.prefix,\"-right\")))},t.prototype.tplUI=function(){var t=this,e=this.prefix,i=[];for(var o in"
+  },
+  {
+    "k": "setGain",
+    "snip": "q(e).toFixed(1)+\"\"}}),this.gain.on(\"move\",(function(e){t.effect.gain=t.ui2eq(e.value),t.audioEffect.setGain(t.effect.gain)})),this.gain.on(\"change\",(function(e){e.manual&&(t.setLocal(),t.config.track(t.ui2eq(e.value).toFixed(1),\"audio_effect_gain\"))}))},t.prototype.c"
+  },
+  {
+    "k": "setGain",
+    "snip": ".config.paused=!0,this.audio.pause())},t.prototype.clear=function(){this.audio.clear()},t.prototype.setGain=function(t){this.audio.setGain(t)},t.prototype.setEffectPreset=function(t,e){void 0===e&&(e=!1),this.audio.setEffect(t,e)},t.prototype.customEffect=function(t,"
+  },
+  {
+    "k": "setGain",
+    "snip": "use())},t.prototype.clear=function(){this.audio.clear()},t.prototype.setGain=function(t){this.audio.setGain(t)},t.prototype.setEffectPreset=function(t,e){void 0===e&&(e=!1),this.audio.setEffect(t,e)},t.prototype.customEffect=function(t,e){void 0===e&&(e=\"10\"),this.au"
+  },
+  {
+    "k": "core:.{0,40}case\\s*[\\\"']audio[\\\"'].",
+    "snip": "e(e.headers,\"x-service-module\")});break;case\"audio\":this.kernelStore.setState({aTag:$e(e.headers,\"x-service-module\")})}},t.prototype.reportMpdList=func"
+  }
+]

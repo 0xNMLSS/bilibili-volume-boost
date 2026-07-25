@@ -1,0 +1,27 @@
+{
+  "r1": {
+    "handler": true,
+    "item": false,
+    "ul": true,
+    "active": false,
+    "called": false,
+    "panel": false,
+    "display": null,
+    "gain": false
+  },
+  "r2": {
+    "handler": true,
+    "item": true,
+    "ul": true,
+    "active": false,
+    "called": true,
+    "panel": true,
+    "display": "block",
+    "gain": true
+  },
+  "v": {
+    "item": true,
+    "panel": true,
+    "display": "block"
+  }
+}

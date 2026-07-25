@@ -1,0 +1,33 @@
+{
+  "r1": {
+    "before": {
+      "active": false,
+      "visible": null
+    },
+    "panel": false,
+    "gain": false,
+    "display": null
+  },
+  "r2": {
+    "active": true,
+    "panel": false,
+    "gain": false
+  },
+  "r3": {
+    "before": {
+      "active": true,
+      "visible": true
+    },
+    "panel": false,
+    "gain": false
+  },
+  "r4": {
+    "panel": true,
+    "gain": true
+  },
+  "g": {
+    "active": true,
+    "panel": true,
+    "gain": true
+  }
+}

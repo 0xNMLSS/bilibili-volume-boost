@@ -1,0 +1,18 @@
+{
+  "ls": {
+    "bpx_player_profile": "{\"lastUnlogintrialView\":0,\"lastUid\":0,\"aiAnimationInfo\":\"[]\",\"aiPromptToastInfo\":\"[]\",\"media\":{\"quality\":0,\"volume\":1,\"nonzeroVol\":1,\"hideBlackGap\":true,\"dolbyAudio\":false,\"audioQuality\":null,\"autoplay\":true,\"handoff\":0,\"seniorTip\":true,\"opEd\":true,\"loudnessSwitch\":0,\"listLoop\":false,\"loop\":false,\"l",
+    "b_miniplayer": "1",
+    "bilibili_player_smart_abr_user_preference_v0_1": "{\"realtime\":{\"display\":{\"width\":1400,\"height\":900},\"cpuCores\":16,\"nowTs\":1785001563857,\"nowHour\":2},\"historyStats\":{\"validVV\":0,\"fullscreenVV\":0},\"historyRecords\":[],\"manualSwitch\":{\"topQn\":0,\"latestQn\":0,\"latestFromQn\":0,\"latestTs\":0,\"count\":0,\"downgradeCount\":0}}",
+    "__reporter-pb-sample-config": "{\"444.8.live-room.chronos.init.before.check\":50,\"333.788.memory.timeline.performance\":50,\"444.8.live-room.uam-player.welcome.failed\":50,\"333.1334.kv-init.error\":1,\"333.1334.kv-init.pv\":1,\"333.40181.secureCollect.collectDeviceInfo\":1,\"333.40181.secureCollect.successReport\":1,\"333.40181.secureCollect.",
+    "bilibili_player_dash_fawkes_config": "{\"common_policy.cid_last_nums\":\"WzEwLDEwMF0=\",\"common_policy.new_pcdn_restriction\":\"eyJzYXZlTWF4U2l6ZSI6eyJjaHJvbWUiOjUyNDI4ODAwMCwibm9uQ2hyb21lIjo1MjQyODgwMDB9LCJtYXhSVENMb2FkIjoyLCJtYXhCaXRyYXRlIjp7InBlYWsiOjQsImRlZmF1bHQiOjJ9fQ==\",\"common_policy.pcdn_banned_browser_list\":\"WyJzYWZhcmkiXQ==\",\"commo",
+    "bilibili_player_kv_config": "{\"dash_config\":{\"abr_limit_by_user_level\":{\"unlogin\":16,\"loginWithoutVip\":80,\"loginWithVip\":116},\"audio_only_config\":{\"enabled\":true,\"default_time\":20,\"audio_only_startup\":false,\"rules\":[{\"id\":\"mid\",\"priority\":1,\"match\":{\"0\":[\"8a6fb9ba905334d9afc89f515c4329ec\",\"8d9fdaf03cda9bac37add8c645755a71\",\"e26"
+  },
+  "after": {
+    "tip": "0.0",
+    "panelDisplay": "block",
+    "hits": []
+  },
+  "reopen": {
+    "ok": false
+  }
+}

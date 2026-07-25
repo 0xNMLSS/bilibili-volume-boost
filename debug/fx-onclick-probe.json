@@ -1,0 +1,19 @@
+{
+  "info": {
+    "itemClass": "",
+    "itemHtml": "<li data-action=\"audio\">视频音效调节</li>",
+    "fiberInfo": null,
+    "parentClick": null,
+    "hasStashed": false,
+    "hooks": []
+  },
+  "methods": [
+    "player.track.requestAudioId",
+    "player.track.getAudioId",
+    "player.track.getAudioList"
+  ],
+  "invoked": {
+    "ok": false,
+    "reason": "no fn"
+  }
+}

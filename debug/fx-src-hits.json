@@ -1,0 +1,193 @@
+{
+  "urls": [
+    "https://s1.hdslb.com/bfs/static/player/main/core.a846b5dd.js",
+    "https://s1.hdslb.com/bfs/seed/fehub/loki/unpkg/svgaplayerweb/svga.min.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.root-extra.bd104d1a.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.lottie_light.b9c0aaac.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.142.0a459fff.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.common-helper.5e4b8a7b.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.283.f4d26449.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.919.2ebc778f.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.779.cb2791ba.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.750.2b534be3.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.751.ab071d90.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.724.368fa693.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.375.6bc10b4b.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.309.cb18da2e.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.531.078f3f3c.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.226.69619fd0.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.40.f6f5ec0d.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.121.5e0a0476.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.732.cbce8752.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.616.3516946f.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.community-helper.fdbaf7bc.js",
+    "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.auxiliary-helper.c4141644.js"
+  ],
+  "hits": [
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "nction(t,e,i){var o=i(50330),n=i.n(o),a=i(88315),s=i.n(a)()(n());s.push([t.id,\".bl-audio-panel{-webkit-font-smoothing:antialiased;background:rgba(33,33,33,.9);border-radius:4px;color:#fff;display:none;left:50%;over"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "orm:translate(-50%,-50%);transform:translate(-50%,-50%);width:400px;z-index:80}.bl-audio-panel-close{fill:#fff;cursor:pointer;height:22px;position:absolute;right:10px;top:10px;width:22px;z-index:2}.bl-audio-panel-m"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "ove{display:-webkit-box;display:-ms-flexbox;display:flex;position:relative}.bl-audio-panel-move.bl-audio-right{-webkit-transform:translateX(-100%);transform:translateX(-100%)}.bl-audio-panel-preset-btn{backgrou"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ",0%,100%,.3);cursor:pointer;display:block;margin:9px;padding:6px 8px;width:20%}.bl-audio-panel-preset-btn:hover{background:#757575}.bl-audio-panel-preset-btn.bl-audio-active{background:#00a1d6;background:var(--bpx-"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "primary-color,#00a1d6)}.bl-audio-panel-preset-btn.bl-audio-active[data-val=default]{background:hsla(0,0%,100%,.3)}.bl-audio-panel-left{-webkit-box-flex:0;-ms-"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "flex:none;flex:none;width:100%}.bl-audio-panel-left-header{border-bottom:1px solid hsla(0,0%,100%,.1);font-size:16px;line-height:40px;margin-bottom:10px}.bl-audio-pan"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "ox;display:-ms-flexbox;display:flex;justify-content:space-between;padding:10px}.bl-audio-panel-left-gain-center{width:220px}.bl-audio-panel-left-preset{-webkit-box-pack:justify;-ms-flex-pack:justify;display:-webkit"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "-ms-flex-wrap:wrap;flex-wrap:wrap;justify-content:space-between;padding:0 10px}.bl-audio-panel-left-reset{-webkit-box-pack:center;-ms-flex-pack:center;border-top:1px solid hsla(0,0%,100%,.1);display:-webkit-box;dis"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ":-ms-flexbox;display:flex;justify-content:center;margin-top:10px;padding:8px 0}.bl-audio-panel-left-show-more{bottom:10px;cursor:pointer;position:absolute;right:20px;-webkit-text-decoration:underline;text-decoratio"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "n:underline;white-space:nowrap}.bl-audio-panel-left-show-more:hover{color:#00a1d6;color:var(--bpx-primary-color,#00a1d6)}.bl-audio-panel-right{-webkit-box-flex:0;-ms-"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "flex:none;flex:none;width:100%}.bl-audio-panel-right-return{cursor:pointer;left:102%;position:absolute;-webkit-text-decoration:underline;text-decoration:underline;top"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ":14px;white-space:nowrap;z-index:3}.bl-audio-panel-right-return:hover{color:#00a1d6;color:var(--bpx-primary-color,#00a1d6)}.bl-audio-panel-right-header{border-bottom:1px "
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ");font-size:12px;line-height:1.5;padding:10px 40px;position:relative;z-index:2}.bl-audio-panel-right-body-eq,.bl-audio-panel-right-header{-ms-flex-pack:distribute;display:-webkit-box;display:-ms-flexbox;display:fle"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "x;justify-content:space-around}.bl-audio-panel-right-body-eq{-ms-flex-wrap:wrap;flex-wrap:wrap;margin:10px}.bl-audio-panel-right-body-eq-slider.bui-slider{height:140p"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "x;margin:10px 0}.bl-audio-panel-right-body-eq-item{-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-box-pack:justify;-ms-flex-pack:just"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ":column;flex-direction:column;justify-content:space-between;margin:10px 0 22px}.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item3,.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-p"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "anel-right-body-eq-item4,.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item5,.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item6,.bl-audio-panel-rig"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "ht-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item7,.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item8,.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-p"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "anel-right-body-eq-item9,.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item5,.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item6,.bl-audio-panel-rig"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "ht-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item7,.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item8,.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-p"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "anel-right-body-eq-item9{display:none}.bl-audio-panel-right-reset{-webkit-box-pack:center;-ms-flex-pack:center;border-top:1px solid hsla(0,0%,100%,.1);display:-webkit-box;di"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "splay:-ms-flexbox;display:flex;justify-content:center;margin-top:10px}.bl-audio-panel-right .bl-audio-panel-preset-btn.bl-audio-active{background:hsla(0,0%,100%,.3)}\",\"\",{version:3,sources:[\"webpack://./.."
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "ckground: @white-3;\\n                }\\n            }\\n        }\\n    }\\n}\\n\",\".bl-audio-panel {\\n  display: none;\\n  position: absolute;\\n  z-index: 80;\\n  pointer-events: auto;\\n  top: 50%;\\n  left: 50%;\\n  width"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "background: rgba(33, 33, 33, 0.9);\\n  -webkit-font-smoothing: antialiased;\\n}\\n.bl-audio-panel-close {\\n  position: absolute;\\n  top: 10px;\\n  right: 10px;\\n  height: 22px;\\n  width: 22px;\\n  fill: #fff;\\n  z-index"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ": 2;\\n  cursor: pointer;\\n}\\n.bl-audio-panel-move {\\n  position: relative;\\n  display: flex;\\n}\\n.bl-audio-panel-move.bl-audio-right {\\n  transform: translateX(-100"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "%);\\n}\\n.bl-audio-panel-preset-btn {\\n  display: block;\\n  width: 20%;\\n  padding: 6px 8px;\\n  margin: 9px;\\n  cursor: pointer;\\n  background: "
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-panel-preset-btn:hover {\\n  background: #757575;\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active {\\n  background: var(--bpx-pr"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "imary-color, #00a1d6);\\n}\\n.bl-audio-panel-preset-btn.bl-audio-active[data-val='default'] {\\n  background: rgba(255, 255, 255, 0.3);\\n}\\n.bl-audio-panel-left {\\n "
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": " flex: none;\\n  width: 100%;\\n}\\n.bl-audio-panel-left-header {\\n  line-height: 40px;\\n  margin-bottom: 10px;\\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1);\\n  fo"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "nt-size: 16px;\\n}\\n.bl-audio-panel-left-gain {\\n  display: flex;\\n  justify-content: space-between;\\n  padding: 10px;\\n}\\n.bl-audio-panel-left-gain-center"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": " {\\n  width: 220px;\\n}\\n.bl-audio-panel-left-preset {\\n  display: flex;\\n  justify-content: space-between;\\n  flex-wrap: wrap;\\n  padding: 0 10px;\\n}\\n.bl-audi"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "0px;\\n  padding: 8px 0;\\n  border-top: 1px solid rgba(255, 255, 255, 0.1);\\n}\\n.bl-audio-panel-left-show-more {\\n  position: absolute;\\n  right: 20px;\\n  bottom: 10px;\\n  text-decoration: underline;\\n  white-space:"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": " nowrap;\\n  cursor: pointer;\\n}\\n.bl-audio-panel-left-show-more:hover {\\n  color: var(--bpx-primary-color, #00a1d6);\\n}\\n.bl-audio-panel-right {\\n  flex: none;\\n  width"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": ": 100%;\\n}\\n.bl-audio-panel-right-return {\\n  position: absolute;\\n  top: 14px;\\n  left: 102%;\\n  text-decoration: underline;\\n  white-space: nowra"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "p;\\n  cursor: pointer;\\n  z-index: 3;\\n}\\n.bl-audio-panel-right-return:hover {\\n  color: var(--bpx-primary-color, #00a1d6);\\n}\\n.bl-audio-panel-right-header {\\n  position: relat"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "x solid rgba(255, 255, 255, 0.1);\\n  line-height: 1.5;\\n  font-size: 12px;\\n}\\n.bl-audio-panel-right-body-eq {\\n  display: flex;\\n  justify-content: space-around;\\n  flex-wrap: wrap;\\n  margin: 10px;\\n}\\n.bl-audio-"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "nel-right-body-eq-slider.bui-slider {\\n  height: 140px;\\n  margin: 10px 0;\\n}\\n.bl-audio-panel-right-body-eq-item {\\n  display: flex;\\n  flex-direction: column;\\n  justify-content: space-between;\\n  margin: 10px 0 "
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "22px;\\n}\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item3,\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item4,\\n.bl-audio-panel"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item5,\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item6,\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "-panel-right-body-eq-item7,\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item8,\\n.bl-audio-panel-right-body.bl-audio-panel-3 .bl-audio-panel-right-body-eq-item9 {\\n  display: non"
+    },
+    {
+      "url": "https://s1.hdslb.com/bfs/static/player/main/widgets/npd.2.4281d996.js",
+      "snip": "e;\\n}\\n.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item5,\\n.bl-audio-panel-right-body.bl-audio-panel-5 .bl-audio-panel-right-body-eq-item6,\\n.bl-audio-panel"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "primed": {
+    "items": [
+      "copyLink",
+      "color",
+      "audio",
+      "keyboard",
+      "version",
+      "info"
+    ],
+    "html": "<li data-action=\"copyLink\">复制视频地址（精准空降）</li><li data-action=\"color\">视频色彩调整</li><li data-action=\"audio\">视频音效调节</li><li data-action=\"keyboard\">快捷键说明</li><li data-action=\"version\">\n                更新历史 4"
+  },
+  "after_dismiss": {
+    "items": [
+      "copyLink",
+      "color",
+      "audio",
+      "keyboard",
+      "version",
+      "info"
+    ],
+    "ulHtml": "<li data-action=\"copyLink\">复制视频地址（精准空降）</li><li data-action=\"color\">视频色彩调整</li><li data-action=\"audio\">视频音效调节</li><li data-action=\"keyboard\">快捷键说明</li><li data-action=\"version\">\n                更新历史 4"
+  },
+  "silent": {
+    "item": true,
+    "items": [
+      "copyLink",
+      "color",
+      "audio",
+      "keyboard",
+      "version",
+      "info"
+    ],
+    "panel": true,
+    "display": "block",
+    "gain": true
+  },
+  "hijack": {
+    "ok": true,
+    "panel": true,
+    "display": "block",
+    "gain": true
+  }
+}

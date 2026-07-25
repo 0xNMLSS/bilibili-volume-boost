@@ -1,0 +1,58 @@
+{
+  "patch": [
+    {
+      "hasDesc": false,
+      "configurable": false
+    },
+    {
+      "patched": true,
+      "sample": false
+    }
+  ],
+  "listeners": [
+    {
+      "type": "click",
+      "src": "function(t){switch(t.target.dataset.action){case\"login\":e.userStore.requestQuickLogin();break;case\"startAnswer\":e.track.e(\"answer_begin\",{from:\"player\"});break;case\"inAnswer\":e.track.e(\"answer_goon\",{from:\"player\"})}}"
+    },
+    {
+      "type": "click",
+      "src": "function(){var e,i,n,o,r,a,s,l,d,u,p,h,m,v,f,y,g,b,_,k,S,w,x,T,A,E,P,C,L,D,I,H,N,j;t.trackInfo.clickBack++;var O=null===(i=null===(e=t.stopDm)||void 0===e?void 0:e.dm)||void 0===i?void 0:i.textData,M=null==O?void 0:O.dmid;if(t.trackExtra.p(\"player.dm-report.click\",\"click\",{dmid:null===(r=null===(o=null===(n=t.stopDm)||void 0===n?void 0:n.dm)||void 0===o?void 0:o.textData)||void 0===r?void 0:r.dmid,msg:null===(l=null===(s=null===(a=t.stopDm)||void 0===a?void 0:a.dm)||void 0===s?void 0:s.textData)||void 0===l?void 0:l.text,is_highlight_dm:!!(null===(p=null===(u=null===(d=t.stopDm)||void 0===d?vo"
+    },
+    {
+      "type": "click",
+      "src": "function(){var e,i,n,o,r,a,s,l,c,d,u,p,h,m,v,f;return t.dmCopy(null===(e=t.stopDm.dm)||void 0===e?void 0:e.textData),t.trackExtra.p(\"player.dm-copy.click\",\"click\",{dmid:null===(o=null===(n=null===(i=t.stopDm)||void 0===i?void 0:i.dm)||void 0===n?void 0:n.textData)||void 0===o?void 0:o.dmid,msg:null===(s=null===(a=null===(r=t.stopDm)||void 0===r?void 0:r.dm)||void 0===a?void 0:a.textData)||void 0===s?void 0:s.text,is_highlight_dm:!!(null===(d=null===(c=null===(l=t.stopDm)||void 0===l?void 0:l.dm)||void 0===c?void 0:c.textData)||void 0===d?void 0:d.isHighLike),is_updm:(null===(h=null===(p=null=="
+    },
+    {
+      "type": "click",
+      "src": "function(){var e,i,n,o,r,a,s,l,c,d,u,p,h,m,v,f,y,g,b;return t.dmListStore.recall(null===(i=null===(e=t.stopDm.dm)||void 0===e?void 0:e.textData)||void 0===i?void 0:i.dmid,null===(o=null===(n=t.stopDm.dm)||void 0===n?void 0:n.textData)||void 0===o?void 0:o.oid).then((function(e){if(e&&(void 0!==e.body.code||e.body.message))0===e.body.code?t.danmakuStore.tooltipCenter(\"recall\",\"撤回成功\"):t.danmakuStore.tooltipCenter(\"recall\",e.body.message);else{t.danmakuStore.tooltipCenter(\"recall\",\"撤回失败，服务器出错\")}})),t.tracks(\"contextmenu_recall\"),t.trackExtra.p(\"player.dm-recall.click\",\"click\",{dmid:null===(s=null"
+    },
+    {
+      "type": "mousedown",
+      "src": "function(e){var n,i;if(e.stopPropagation(),2!==e.button){var o=e.target,r=o.dataset.id;\"function\"==typeof(null===(n=t.outList)||void 0===n?void 0:n.click)?t.outList.click(o):\"function\"==typeof(null===(i=t.menuList[r])||void 0===i?void 0:i.click)&&t.menuList[r].click(r),setTimeout((function(){t.hide()}),100)}}"
+    },
+    {
+      "type": "click",
+      "src": "function(){e.menuStore.hideAllPopupPanel(),e.menuStore.menuStore.setState({showIssue:!0}),e.track.e(\"player_feedback\")}"
+    }
+  ],
+  "syn": {
+    "forgedTrusted": false,
+    "panel": false,
+    "display": null,
+    "listenerCount": 6,
+    "handlers": [
+      "click",
+      "mousedown"
+    ]
+  },
+  "after": {
+    "forgedOnClick": false,
+    "panel": false,
+    "display": null
+  },
+  "call_handler": {
+    "ok": true,
+    "panel": false,
+    "display": null
+  }
+}

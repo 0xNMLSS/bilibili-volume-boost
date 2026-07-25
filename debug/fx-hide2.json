@@ -1,0 +1,28 @@
+{
+  "hide": {
+    "track": {
+      "w": 220,
+      "h": 2,
+      "l": -71.5625,
+      "t": 61
+    },
+    "tip": "6.0"
+  },
+  "reopen": {
+    "panel": true,
+    "display": "block",
+    "track": {
+      "w": 220,
+      "h": 2
+    },
+    "tip": "6.0",
+    "tipAfter": "2.9"
+  },
+  "just_show": {
+    "track": {
+      "w": 220,
+      "h": 2
+    },
+    "tip": "2.9"
+  }
+}

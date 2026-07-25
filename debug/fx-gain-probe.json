@@ -1,0 +1,64 @@
+{
+  "kids": [
+    {
+      "tag": "DIV",
+      "class": "bui-area",
+      "style": "",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-track\n            \n            \n            ",
+      "style": "",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-bar-wrap",
+      "style": "",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-bar bui-bar-normal",
+      "style": "transform: scaleX(0.5);",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-thumb",
+      "style": "transform: translateX(104px);",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-thumb-tooltip",
+      "style": "",
+      "text": "0.0"
+    },
+    {
+      "tag": "DIV",
+      "class": "bui-thumb-dot",
+      "style": "",
+      "text": ""
+    }
+  ],
+  "panelText": "音效调节\n3D环绕\n超重低音\n浴室\n音乐厅\n听筒\n钢琴\n流行时尚\n蓝调\n清澈人声\n音量增强\n-12dp\n0.0\n+12dp\n重置\n自定义",
+  "media": {
+    "quality": 0,
+    "volume": 1,
+    "nonzeroVol": 1,
+    "hideBlackGap": true,
+    "dolbyAudio": false,
+    "audioQuality": null,
+    "autoplay": true,
+    "handoff": 0,
+    "seniorTip": true,
+    "opEd": true,
+    "loudnessSwitch": 0,
+    "listLoop": false,
+    "loop": false,
+    "longPressRate": -1
+  },
+  "gainHtml": "<div class=\"bl-audio-panel-left-gain-center bui bui-slider bui-dark\"><div class=\"bui-area\"><div class=\"bui-track\n            \n            \n            \" style=\"\">\n    \n        <div class=\"bui-bar-wrap\">\n            \n            \n            <div class=\"bui-bar bui-bar-normal\" role=\"progressbar\" style=\"transform: scaleX(0.5);\"></div>\n            \n        </div>\n    \n    \n    <div class=\"bui-thumb\" style=\"transform: translateX(104px);\">\n        \n        <div class=\"bui-thumb-tooltip\">0.0</div>\n        \n        \n        <div class=\"bui-thumb-dot\" style=\"\"></div>\n        \n    </div>\n</div></div></div>"
+}

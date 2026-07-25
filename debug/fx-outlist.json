@@ -1,0 +1,13 @@
+{
+  "fns": 1,
+  "hasItem": true,
+  "hasUl": true,
+  "mdSrc": "function(e){var n,i;if(e.stopPropagation(),2!==e.button){var o=e.target,r=o.dataset.id;\"function\"==typeof(null===(n=t.outList)||void 0===n?void 0:n.click)?t.outList.click(o):\"function\"==typeof(null===(i=t.menuList[r])||void 0===i?void 0:i.click)&&t.menuList[r].click(r),setTimeout((function(){t.hide()}),100)}}",
+  "mdTargetCls": "bpx-player-contextmenu bpx-player-black bpx-player-active",
+  "targetOverride": true,
+  "called": true,
+  "dispatchedOnItem": true,
+  "panel": true,
+  "display": "block",
+  "gain": true
+}

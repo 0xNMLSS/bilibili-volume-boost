@@ -1,0 +1,47 @@
+{
+  "info": {
+    "getterSrc": {},
+    "methodHits": [],
+    "kKeys": [
+      "switchSourcePromise",
+      "initAbortController",
+      "id",
+      "qnSwitchingInfo",
+      "lastVideoFrameDataUrl",
+      "config",
+      "state",
+      "timer",
+      "events",
+      "components",
+      "video",
+      "onVideoSwitchSourceEnded",
+      "player"
+    ],
+    "components": {
+      "type": "object",
+      "keys": [
+        "networkActivity",
+        "bufferingInfo",
+        "bufferingStrategy",
+        "performanceInfo",
+        "ncDisableStrategy"
+      ],
+      "isArray": false,
+      "len": null,
+      "names": [
+        "networkActivity:e",
+        "bufferingInfo:e",
+        "bufferingStrategy:e",
+        "performanceInfo:e",
+        "ncDisableStrategy:e"
+      ]
+    },
+    "hits": []
+  },
+  "opened": {
+    "panel": false,
+    "display": null,
+    "tip": null,
+    "showEffect": null
+  }
+}

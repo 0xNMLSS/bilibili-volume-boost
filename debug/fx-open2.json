@@ -1,0 +1,57 @@
+{
+  "menu_dump": {
+    "tag": "LI",
+    "className": "",
+    "dataAction": "audio",
+    "html": "<li data-action=\"audio\">视频音效调节</li>",
+    "keys": [],
+    "special": {},
+    "parentSpecial": [
+      {
+        "tag": "DIV",
+        "className": "player-wrap",
+        "ks": [
+          "__vue__"
+        ]
+      }
+    ],
+    "listeners": null,
+    "menuHtml": "<ul class=\"bpx-player-contextmenu bpx-player-black bpx-player-active\" style=\"top: 263px; left: 468px;\"><li data-action=\"copyLink\">复制视频地址（精准空降）</li><li data-action=\"color\">视频色彩调整</li><li data-action=\"audio\">视频音效调节</li><li data-action=\"keyboard\">快捷键说明</li><li data-action=\"version\">\n                更新历史 4.9.90-5d85e7cd\n            </li><li data-action=\"info\">视频统计信息</li></ul>"
+  },
+  "panel_info": {
+    "className": "bl-audio-panel",
+    "special": {},
+    "close": {
+      "tag": "DIV",
+      "className": "bl-audio-panel-close",
+      "text": ""
+    },
+    "gainExists": true
+  },
+  "hidden_gain": {
+    "ok": true,
+    "rect": {
+      "w": 0,
+      "h": 0,
+      "l": 0,
+      "t": 0
+    },
+    "tip": "0.0"
+  },
+  "reopen": {
+    "tried": true,
+    "ok": false,
+    "menu": true
+  },
+  "clip_test": {
+    "err": "no panel"
+  },
+  "strings": [
+    "player.toggleQualityToastLock",
+    "player.sharePanel",
+    "player.endPanel",
+    "player.track.requestAudioId",
+    "player.track.getAudioId",
+    "player.track.getAudioList"
+  ]
+}

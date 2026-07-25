@@ -1,0 +1,41 @@
+{
+  "handleClass": "bui-thumb",
+  "handleStyle": "transform: translateX(186.786px);",
+  "trackClass": "bui-track",
+  "trackStyle": "",
+  "media": {
+    "quality": 0,
+    "volume": 1,
+    "nonzeroVol": 1,
+    "hideBlackGap": true,
+    "dolbyAudio": false,
+    "audioQuality": null,
+    "autoplay": true,
+    "handoff": 0,
+    "seniorTip": true,
+    "opEd": true,
+    "loudnessSwitch": 0,
+    "listLoop": false,
+    "loop": false,
+    "longPressRate": -1
+  },
+  "leafTexts": [
+    "音效调节",
+    "3D环绕",
+    "超重低音",
+    "浴室",
+    "音乐厅",
+    "听筒",
+    "钢琴",
+    "流行时尚",
+    "蓝调",
+    "清澈人声",
+    "音量增强",
+    "-12dp",
+    "9.6",
+    "+12dp",
+    "重置",
+    "自定义"
+  ],
+  "rootHtml": "<div class=\"bl-audio-panel-left-gain-center bui bui-slider bui-dark\"><div class=\"bui-area\"><div class=\"bui-track\" style=\"\">\n    \n        <div class=\"bui-bar-wrap\">\n            \n            \n            <div class=\"bui-bar bui-bar-normal\" role=\"progressbar\" style=\"transform: scaleX(0.898011);\"></div>\n            \n        </div>\n    \n    \n    <div class=\"bui-thumb\" style=\"transform: translateX(186.786px);\">\n        \n        <div class=\"bui-thumb-tooltip\">9.6</div>\n        \n        \n        <div class=\"bui-thumb-dot\" style=\"\"></div>\n        \n    </div>\n</div></div></div>"
+}

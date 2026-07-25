@@ -1,0 +1,66 @@
+{
+  "result": {
+    "cap": [],
+    "hasLast": false,
+    "lastSrc": null,
+    "chunkNames": [
+      "webpackChunkwebpackLogReporter",
+      "webpackChunk_bilibili_player_danmaku_x_special",
+      "webpackChunk_bilibili_player_danmaku_x_interact"
+    ],
+    "invoked": null,
+    "hits": [],
+    "hitFns": []
+  },
+  "after": {
+    "chain": [
+      {
+        "tag": "DIV",
+        "cls": "bl-audio-panel",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "bpx-player-video-area",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "bpx-player-primary-area",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "bpx-player-container bpx-state-no-cursor",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "bpx-docker bpx-docker-major",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "keys": []
+      },
+      {
+        "tag": "DIV",
+        "cls": "player-wrap",
+        "keys": [
+          "__vue__"
+        ]
+      },
+      {
+        "tag": "DIV",
+        "cls": "left-container scroll-sticky",
+        "keys": [
+          "_prevClass"
+        ]
+      }
+    ],
+    "ckeys": [],
+    "dig": [],
+    "playerType": "object"
+  }
+}

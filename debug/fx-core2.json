@@ -1,0 +1,69 @@
+{
+  "info": {
+    "coreType": "function",
+    "coreLen": 0,
+    "coreSrc": "function(){return e.kernelStore.dashKernel||e.kernelStore.flvKernel}",
+    "callResultType": "object",
+    "callKeys": [
+      "switchSourcePromise",
+      "initAbortController",
+      "id",
+      "qnSwitchingInfo",
+      "lastVideoFrameDataUrl",
+      "config",
+      "state",
+      "timer",
+      "events",
+      "components",
+      "video",
+      "onVideoSwitchSourceEnded",
+      "player"
+    ],
+    "callPType": "object",
+    "callPKeys": [
+      "switchSourcePromise",
+      "initAbortController",
+      "id",
+      "qnSwitchingInfo",
+      "lastVideoFrameDataUrl",
+      "config",
+      "state",
+      "timer",
+      "events",
+      "components",
+      "video",
+      "onVideoSwitchSourceEnded",
+      "player"
+    ],
+    "interesting": {
+      "__core": {
+        "type": "undefined",
+        "get": true,
+        "enumerable": true
+      }
+    },
+    "elements": [
+      "container",
+      "videoArea",
+      "controlWrap",
+      "topTitle",
+      "topFollow",
+      "subtitle",
+      "endingPanel",
+      "qualityBubble",
+      "summaryWrap"
+    ],
+    "states": {
+      "initError": false,
+      "pipEnabled": true,
+      "fullscreenEnabled": true,
+      "majorCtrlHidden": true,
+      "mainScreen": 0,
+      "sideScreen": null
+    },
+    "vueHits": []
+  },
+  "opened": {
+    "ok": false
+  }
+}

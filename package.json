@@ -1,0 +1,14 @@
+{
+  "name": "bilibili-volume-boost",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/**/*.test.mjs",
+    "test:e2e": "node debug/volume-boost-e2e.mjs",
+    "test:e2e:py": "py -3 debug/volume-boost-e2e.py",
+    "test:all": "npm run test && npm run test:e2e:py"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}

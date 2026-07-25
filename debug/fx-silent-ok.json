@@ -1,0 +1,27 @@
+{
+  "a": {
+    "name": "handler",
+    "item": false,
+    "panel": false,
+    "display": null,
+    "gain": false,
+    "tip": null
+  },
+  "b": {
+    "name": "dispatch",
+    "item": false,
+    "panel": false,
+    "display": null,
+    "gain": false,
+    "tip": null
+  },
+  "c": {
+    "tip": null,
+    "tw": null,
+    "name": "hide_set",
+    "item": false,
+    "panel": false,
+    "display": null,
+    "gain": false
+  }
+}

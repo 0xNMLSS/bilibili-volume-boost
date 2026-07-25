@@ -1,0 +1,263 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xx411c7mD/",
+  "checks": [
+    {
+      "name": "debug api",
+      "pass": true,
+      "detail": {
+        "ok": true,
+        "gain": 1.5,
+        "gainNode": 1.5,
+        "videoVolume": 1,
+        "stored": "1.5"
+      }
+    },
+    {
+      "name": "setBoost 1.5 persists",
+      "pass": true,
+      "detail": 1.5
+    },
+    {
+      "name": "GainNode == 1.5",
+      "pass": true,
+      "detail": 1.5
+    },
+    {
+      "name": "visible when hovering speaker icon",
+      "pass": true,
+      "detail": {
+        "ok": true,
+        "w": 32,
+        "h": 100,
+        "display": "flex",
+        "visibility": "visible"
+      }
+    },
+    {
+      "name": "panel visible beside box",
+      "pass": true,
+      "detail": {
+        "cardLeft": 715,
+        "boxLeft": 753
+      }
+    },
+    {
+      "name": "number shows 150 after setBoost(1.5)",
+      "pass": true,
+      "detail": "150"
+    },
+    {
+      "name": "card height matches native box (|Δ|<=2)",
+      "pass": true,
+      "detail": {
+        "heightDelta": 0,
+        "card": {
+          "w": 32,
+          "h": 100,
+          "top": 542,
+          "left": 715,
+          "bottom": 642,
+          "bg": "rgba(20, 20, 20, 0.9)",
+          "radius": "2px",
+          "font": "0px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "box": {
+          "w": 32,
+          "h": 100,
+          "top": 542,
+          "left": 753,
+          "bottom": 642,
+          "bg": "rgba(20, 20, 20, 0.9)",
+          "radius": "2px",
+          "font": "0px",
+          "color": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "card top/bottom aligned (|Δ|<=2)",
+      "pass": true,
+      "detail": {
+        "topDelta": 0,
+        "bottomDelta": 0
+      }
+    },
+    {
+      "name": "thumb is circle ~12px",
+      "pass": true,
+      "detail": {
+        "w": 12,
+        "h": 12,
+        "top": 597,
+        "left": 725,
+        "bottom": 609,
+        "bg": "rgb(0, 161, 214)",
+        "radius": "50%",
+        "font": "0px",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "name": "track thin vertical",
+      "pass": true,
+      "detail": {
+        "w": 2,
+        "h": 62,
+        "top": 572,
+        "left": 730,
+        "bottom": 634,
+        "bg": "rgba(255, 255, 255, 0.3)",
+        "radius": "1px",
+        "font": "0px",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "name": "fill ~50% at 150",
+      "pass": true,
+      "detail": {
+        "w": 2,
+        "h": 31,
+        "top": 603,
+        "left": 730,
+        "bottom": 634,
+        "bg": "rgb(0, 161, 214)",
+        "radius": "1px",
+        "font": "0px",
+        "color": "rgb(255, 255, 255)",
+        "heightCss": "50%"
+      }
+    },
+    {
+      "name": "fill color #00a1d6",
+      "pass": true,
+      "detail": "rgb(0, 161, 214)"
+    },
+    {
+      "name": "thumb color #00a1d6",
+      "pass": true,
+      "detail": "rgb(0, 161, 214)"
+    },
+    {
+      "name": "track height close to native (|Δ|<=16)",
+      "pass": true,
+      "detail": {
+        "ours": 62,
+        "native": 60,
+        "dh": 2
+      }
+    },
+    {
+      "name": "click top → high boost",
+      "pass": true,
+      "detail": "194"
+    },
+    {
+      "name": "GainNode follows UI",
+      "pass": true,
+      "detail": {
+        "gain": 1.94,
+        "ui": "194"
+      }
+    }
+  ],
+  "metrics": {
+    "box": {
+      "w": 32,
+      "h": 100,
+      "top": 542,
+      "left": 753,
+      "bottom": 642,
+      "bg": "rgba(20, 20, 20, 0.9)",
+      "radius": "2px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "card": {
+      "w": 32,
+      "h": 100,
+      "top": 542,
+      "left": 715,
+      "bottom": 642,
+      "bg": "rgba(20, 20, 20, 0.9)",
+      "radius": "2px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "panel": {
+      "w": 38,
+      "h": 100,
+      "top": 542,
+      "left": 715,
+      "bottom": 642,
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "heightDelta": 0,
+    "topDelta": 0,
+    "bottomDelta": 0,
+    "num": {
+      "text": "150",
+      "w": 32,
+      "h": 16,
+      "top": 550,
+      "left": 715,
+      "bottom": 566,
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "12px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "track": {
+      "w": 2,
+      "h": 62,
+      "top": 572,
+      "left": 730,
+      "bottom": 634,
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "1px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "fill": {
+      "w": 2,
+      "h": 31,
+      "top": 603,
+      "left": 730,
+      "bottom": 634,
+      "bg": "rgb(0, 161, 214)",
+      "radius": "1px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)",
+      "heightCss": "50%"
+    },
+    "thumb": {
+      "w": 12,
+      "h": 12,
+      "top": 597,
+      "left": 725,
+      "bottom": 609,
+      "bg": "rgb(0, 161, 214)",
+      "radius": "50%",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "fillColor": "rgb(0, 161, 214)",
+    "thumbColor": "rgb(0, 161, 214)",
+    "nativeTrack": {
+      "w": 2,
+      "h": 60,
+      "top": 572,
+      "left": 768,
+      "bottom": 632,
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "0px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "panelLeftOfBox": true
+  }
+}

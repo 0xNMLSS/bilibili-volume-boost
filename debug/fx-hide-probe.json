@@ -1,0 +1,95 @@
+{
+  "base": {
+    "panel": {
+      "w": 400,
+      "h": 278,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "track": {
+      "w": 220,
+      "h": 2,
+      "l": 430.4375,
+      "t": 485
+    },
+    "tip": "0.0",
+    "html": "<div class=\"bl-audio-panel\" style=\"display: block;\">\n                    <div class=\"bl-audio-panel-close\"><svg xmlns=\"http://www.w3.org/2000/svg\" xml:space=\"preserve\" data-pointer=\"none\" viewBox=\"0 0"
+  },
+  "results": {
+    "opacity0": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    },
+    "vis_hidden": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    },
+    "clip": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    },
+    "offscreen_size": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    },
+    "transform": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    },
+    "left_neg": {
+      "track": {
+        "w": 0,
+        "h": 0,
+        "l": 0
+      },
+      "tipBefore": "0.0",
+      "tipAfter": "0.0"
+    }
+  },
+  "close": {
+    "before": true,
+    "after": true,
+    "display": "none",
+    "visibility": "visible",
+    "opacity": "1",
+    "className": "bl-audio-panel",
+    "rect": {
+      "w": 0,
+      "h": 0
+    }
+  },
+  "reopen": {
+    "clickedMenu": true,
+    "panel": true,
+    "track": {
+      "w": 0,
+      "h": 0
+    }
+  }
+}

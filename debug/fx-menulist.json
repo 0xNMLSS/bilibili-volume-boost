@@ -1,0 +1,99 @@
+{
+  "menus": [
+    {
+      "type": "click",
+      "src": "function(t){switch(t.target.dataset.action){case\"login\":e.userStore.requestQuickLogin();break;case\"startAnswer\":e.track.e(\"answer_begin\",{from:\"player\"});break;case\"inAnswer\":e.track.e(\"answer_goon\",{from:\"player\"})}}",
+      "targetTag": "DIV",
+      "targetCls": "bpx-player-dm-wrap"
+    },
+    {
+      "type": "mousedown",
+      "src": "function(e){var n,i;if(e.stopPropagation(),2!==e.button){var o=e.target,r=o.dataset.id;\"function\"==typeof(null===(n=t.outList)||void 0===n?void 0:n.click)?t.outList.click(o):\"function\"==typeof(null===(i=t.menuList[r])||void 0===i?void 0:i.click)&&t.menuList[r].click(r),setTimeout((function(){t.hide()}),100)}}",
+      "targetTag": "UL",
+      "targetCls": "bpx-player-contextmenu bpx-player-black"
+    },
+    {
+      "type": "click",
+      "src": "function(){e.menuStore.hideAllPopupPanel(),e.menuStore.menuStore.setState({showIssue:!0}),e.track.e(\"player_feedback\")}",
+      "targetTag": "DIV",
+      "targetCls": "bpx-player-top-issue"
+    },
+    {
+      "type": "click",
+      "src": "function t(r){var n=r.target;for(;n&&n.tagName!==\"A\";)n=n.parentNode;if((n==null?void 0:n.tagName)!==\"A\")return;var i=n.getAttribute(\"href\");if(!i||/spm_id_from=/.test(i)||!/\\/\\//.test(i)||/^blob:/.test(i)||!/(bili|b(\\d*).tv)/.test(i))return;/^\\/\\//.test(i)&&(i=\"\".concat(window.location.protocol).concat(i));var a=new URL(i),o=Kr().split(\".\");if(o[2]=n.dataset.mod||\"0\",o[3]=n.dataset.idx||\"0\",n.dataset.spmid){var l=n.dataset.spmid.split(\".\");o[0]=l[0],o[1]=l[1];}n.dataset.ext&&(o[4]=n.dataset.ext);var s=a.search?\"\".concat(a.search,\"&spm_id_from=\").concat(o.join(\".\")):\"?spm_id_from=\".concat(o.join(\".\"));n.setAttribute(\"href\",a.origin+a.pathname+s+a.hash);}",
+      "targetTag": "DIV",
+      "targetCls": "bili-header fixed-header"
+    }
+  ],
+  "attrs": {
+    "ulCls": "bpx-player-contextmenu bpx-player-black bpx-player-active",
+    "items": [
+      {
+        "text": "复制视频地址（精准空降）",
+        "attrs": {
+          "data-action": "copyLink"
+        },
+        "dataset": {
+          "action": "copyLink"
+        }
+      },
+      {
+        "text": "视频色彩调整",
+        "attrs": {
+          "data-action": "color"
+        },
+        "dataset": {
+          "action": "color"
+        }
+      },
+      {
+        "text": "视频音效调节",
+        "attrs": {
+          "data-action": "audio"
+        },
+        "dataset": {
+          "action": "audio"
+        }
+      },
+      {
+        "text": "快捷键说明",
+        "attrs": {
+          "data-action": "keyboard"
+        },
+        "dataset": {
+          "action": "keyboard"
+        }
+      },
+      {
+        "text": "更新历史 4.9.91-rc.4906.0-3b2b761e",
+        "attrs": {
+          "data-action": "version"
+        },
+        "dataset": {
+          "action": "version"
+        }
+      },
+      {
+        "text": "视频统计信息",
+        "attrs": {
+          "data-action": "info"
+        },
+        "dataset": {
+          "action": "info"
+        }
+      }
+    ]
+  },
+  "found": {
+    "hits": [],
+    "fired": null,
+    "panel": false,
+    "display": null,
+    "hasAudioClick": false,
+    "menuHostKeys": null,
+    "menuListKeys": null
+  },
+  "called": {
+    "ok": false
+  }
+}
